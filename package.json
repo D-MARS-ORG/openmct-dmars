@@ -22,7 +22,7 @@
   },
   "homepage": "https://github.com/D-MARS-ORG/openmct-dmars#readme",
   "dependencies": {
-    "@babel/core": "^7.7.7",
+    "@babel/core": "^7.29.21",
     "@babel/node": "^7.7.7",
     "@babel/preset-env": "^7.7.7",
     "@types/cors": "^2.8.8",
