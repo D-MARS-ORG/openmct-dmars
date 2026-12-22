@@ -14,7 +14,7 @@ The project has three uses, and each needs a different kind of hosting. Only the
 1. In the repository settings, under Pages, choose **GitHub Actions** as the source. This is needed once.
 2. Under Actions, run the **Publish demo** workflow. It builds, tests and publishes the site.
 
-Publishing is started by hand, so nothing goes public by accident. To publish every change to `dev`, add a `push` trigger to `.github/workflows/pages.yml`.
+Publishing is started by hand, so nothing goes public by accident. To publish every change to `main`, add a `push` trigger to `.github/workflows/pages.yml`.
 
 The build uses relative paths, so `dist/` also works on any other static host.
 
