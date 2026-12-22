@@ -243,19 +243,19 @@
   "events": [
     {
       "id": "eco2-peak",
-      "name": "Highest eCO2 reading, Habitat 1",
+      "name": "eCO2 peak in Habitat 1",
       "nodeId": "ad702d2d-a134-407b-9cf7-270151ee177e",
       "time": 1634482365014
     },
     {
       "id": "cold-morning",
-      "name": "Lowest temperature, Habitat 2",
+      "name": "Coldest point in Habitat 2",
       "nodeId": "af281f1c-c732-4443-9a67-ccf4ff9f7f68",
       "time": 1635711574901
     },
     {
       "id": "airlock-heat",
-      "name": "Highest temperature, Airlock",
+      "name": "Hottest point in the Airlock",
       "nodeId": "0104fbed-e735-4a81-b694-7065807af3ed",
       "time": 1635409518770
     }

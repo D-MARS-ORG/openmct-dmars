@@ -13,43 +13,46 @@
   </head>
   <body>
     <header>
-      <div class="title">
+      <div class="row">
         <h1>One habitat, two control rooms</h1>
         <p id="description"></p>
+        <select id="mission" aria-label="Mission"></select>
       </div>
-      <div class="controls">
-        <label
-          >Mission
-          <select id="mission"></select
-        ></label>
+      <div class="row">
         <button id="play" type="button">Pause</button>
-        <label>
-          Speed
-          <select id="speed">
-            <option value="1">1x</option>
-            <option value="60">60x</option>
-            <option value="300">300x</option>
-            <option value="1800">1800x</option>
-          </select>
-        </label>
-        <label
-          >Jump to
-          <select id="event"></select
-        ></label>
-        <button id="jump" type="button">Go</button>
         <time id="now"></time>
+        <input id="timeline" type="range" aria-label="Mission time" step="60000" />
+        <select id="speed" aria-label="Speed">
+          <option value="1">1x</option>
+          <option value="60">60x</option>
+          <option value="300">300x</option>
+          <option value="1800">1800x</option>
+        </select>
       </div>
-      <input id="timeline" type="range" aria-label="Mission time" step="60000" />
+      <div class="row">
+        <div id="measurements" class="choices" role="group" aria-label="Measurement"></div>
+        <div id="events" class="choices" role="group" aria-label="Jump to">
+          <span>Jump to</span>
+        </div>
+      </div>
     </header>
     <main>
       <section id="habitat">
-        <h2>Habitat (Mars) <span>live</span></h2>
-        <p class="status" aria-live="polite"></p>
+        <div class="heading">
+          <h2>Habitat (Mars) <span>live</span></h2>
+          <p class="status"></p>
+          <a target="_blank" title="Open this room in the full Open MCT">Full view</a>
+        </div>
+        <ul class="readings"></ul>
         <iframe title="Habitat control room"></iframe>
       </section>
       <section id="earth">
-        <h2>Mission Support (Earth) <span id="delay"></span></h2>
-        <p class="status" aria-live="polite"></p>
+        <div class="heading">
+          <h2>Mission Support (Earth) <span id="delay"></span></h2>
+          <p class="status"></p>
+          <a target="_blank" title="Open this room in the full Open MCT">Full view</a>
+        </div>
+        <ul class="readings"></ul>
         <iframe title="Mission Support control room"></iframe>
       </section>
     </main>

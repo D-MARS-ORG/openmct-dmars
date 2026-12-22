@@ -14,7 +14,8 @@ const mission = await loadMission(parameters.get('mission') ?? DEFAULT_MISSION);
 const recording = new Recording(await fetchJson<RecordingFile>(mission.recording));
 
 const firstEvent = mission.events[0]?.time ?? recording.range.start;
-let playback = startPlayback(firstEvent - EVENT_LEAD_MS, DEFAULT_SPEED, Date.now());
+const startTime = Number(parameters.get('time')) || firstEvent - EVENT_LEAD_MS;
+let playback = startPlayback(startTime, DEFAULT_SPEED, Date.now());
 const now = () => missionTimeAt(playback, Date.now(), recording.range);
 
 const downlink = new Downlink(
@@ -24,6 +25,9 @@ const downlink = new Downlink(
   now
 );
 const clock = new MissionClock(now);
+
+// The side-by-side page shows only the plot; see the style in room.html.
+document.documentElement.classList.toggle('plot-only', parameters.has('plot-only'));
 
 const { openmct } = window;
 openmct.setAssetPath('openmct');

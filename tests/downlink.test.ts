@@ -91,6 +91,13 @@ describe('gaps', () => {
     expect(sample.time).toBe(at(120));
   });
 
+  it('has no current reading while a sensor is silent', () => {
+    const { clock, link } = room(10, 45);
+    expect(link.current('a')?.time).toBe(at(30));
+    clock.now = at(80);
+    expect(link.current('a')).toBeUndefined();
+  });
+
   it('returns nothing for an unknown sensor', () => {
     expect(room(0, 200).link.history('missing', at(0), at(200))).toEqual([]);
   });

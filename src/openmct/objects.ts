@@ -4,6 +4,7 @@ import type { DomainObject, Identifier, OpenMCT } from './openmct';
 export const NAMESPACE = 'dmars';
 export const SENSOR_TYPE = 'dmars.sensor';
 export const OVERVIEW_KEY = 'overview';
+export const plotKey = (measurement: string) => `plot.${measurement}`;
 
 const id = (key: string): Identifier => ({ namespace: NAMESPACE, key });
 const at = (key: string) => `${NAMESPACE}:${key}`;
@@ -14,7 +15,7 @@ const ROOM_NAMES: Record<Room, string> = {
 };
 
 /** One colour per place, the same in every plot. */
-const PLACE_COLOURS = ['#e0784a', '#f2c14e', '#7bc96f', '#5aa9e6', '#c78be0', '#e06c9f'];
+export const PLACE_COLOURS = ['#e0784a', '#f2c14e', '#7bc96f', '#5aa9e6', '#c78be0', '#e06c9f'];
 
 /** Builds the whole object tree of a mission from its habitat file. */
 export function buildObjects(mission: Mission, room: Room): Map<string, DomainObject> {
@@ -24,7 +25,6 @@ export function buildObjects(mission: Mission, room: Room): Map<string, DomainOb
 
   const root = mission.id;
   const placeKey = (place: string) => `place.${place}`;
-  const plotKey = (measurement: string) => `plot.${measurement}`;
   const colourOf = (place: string) =>
     PLACE_COLOURS[mission.places.findIndex((p) => p.id === place) % PLACE_COLOURS.length];
   const sensorsWhere = (field: 'place' | 'measurement', value: string) =>

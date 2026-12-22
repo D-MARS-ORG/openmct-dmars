@@ -36,6 +36,12 @@ export class Downlink {
     return this.source.between(nodeId, start, Math.min(end, this.visibleUntil())).at(-1);
   }
 
+  /** The reading a room would call current, or undefined if the sensor has gone silent. */
+  current(nodeId: string): Sample | undefined {
+    const until = this.visibleUntil();
+    return this.latest(nodeId, until - this.gapLength, until);
+  }
+
   /** Samples that became visible after `since`, for live updates. */
   arrivedSince(nodeId: string, since: number): Sample[] {
     const arrived = this.source.between(nodeId, since + 1, this.visibleUntil());

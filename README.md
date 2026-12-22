@@ -28,7 +28,7 @@ npm ci
 npm run dev
 ```
 
-Open the address it prints. To see the delay, press **Go** next to an event and watch the status line above each room. At 60x speed, ten minutes take ten seconds.
+Open the address it prints. To see the delay, choose an event under **Jump to** and watch the line above each room. At 60x speed, ten minutes take ten seconds.
 
 Each room also works alone: `room.html?room=habitat` and `room.html?room=earth`.
 
@@ -40,7 +40,7 @@ flowchart LR
   M[Habitat file] --> H & E
   S --> D0[Downlink<br/>no delay] --> H[Habitat room<br/>Open MCT]
   S --> D10[Downlink<br/>10 minutes] --> E[Earth room<br/>Open MCT]
-  P[Side-by-side page<br/>play, speed, jump] -. mission time .-> H & E
+  P[Side-by-side page<br/>play, speed, jump, measurement] -. mission time .-> H & E
 ```
 
 - **Habitat file** (`public/missions/*.json`): places, sensors, units, delay and events. A new habitat needs a new file, not new code.

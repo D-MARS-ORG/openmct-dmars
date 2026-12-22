@@ -11,6 +11,19 @@
       .l-shell__create-button {
         display: none;
       }
+      /* Inside the side-by-side page: only the plot, without Open MCT's toolbars. */
+      .plot-only .l-shell__head,
+      .plot-only .l-shell__pane-tree,
+      .plot-only .l-shell__pane-inspector,
+      .plot-only .l-shell__main-view-browse-bar,
+      .plot-only .l-shell__time-conductor,
+      .plot-only .c-plot-legend,
+      .plot-only .gl-plot-y-label-swatch-container {
+        display: none !important;
+      }
+      .plot-only .l-shell__main-container {
+        inset: 0 !important;
+      }
     </style>
   </head>
   <body>
