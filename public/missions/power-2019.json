@@ -1,0 +1,136 @@
+{
+  "id": "power-2019",
+  "name": "Habitat power, 2019",
+  "description": "Inverter readings from an earlier D-MARS mission, March 2019.",
+  "recording": "data/power-2019.json",
+  "sampleIntervalSeconds": 600,
+  "earthDelaySeconds": 600,
+  "places": [
+    {
+      "id": "power-system",
+      "name": "Power system"
+    }
+  ],
+  "measurements": [
+    {
+      "id": "ac_watt",
+      "name": "Load",
+      "unit": "W",
+      "decimals": 0
+    },
+    {
+      "id": "load_percent",
+      "name": "Load level",
+      "unit": "%",
+      "decimals": 0
+    },
+    {
+      "id": "batt_capacity",
+      "name": "Battery level",
+      "unit": "%",
+      "decimals": 0
+    },
+    {
+      "id": "batt_volt",
+      "name": "Battery voltage",
+      "unit": "V",
+      "decimals": 1
+    },
+    {
+      "id": "batt_charge_amps",
+      "name": "Battery charging current",
+      "unit": "A",
+      "decimals": 0
+    },
+    {
+      "id": "batt_discharge_amps",
+      "name": "Battery discharging current",
+      "unit": "A",
+      "decimals": 0
+    },
+    {
+      "id": "pv_volts",
+      "name": "Solar panel voltage",
+      "unit": "V",
+      "decimals": 1
+    },
+    {
+      "id": "pv_amps",
+      "name": "Solar panel current",
+      "unit": "A",
+      "decimals": 0
+    },
+    {
+      "id": "temp",
+      "name": "Inverter temperature",
+      "unit": "°C",
+      "decimals": 0
+    }
+  ],
+  "sensors": [
+    {
+      "nodeId": "power-2019.ac_watt",
+      "place": "power-system",
+      "measurement": "ac_watt"
+    },
+    {
+      "nodeId": "power-2019.load_percent",
+      "place": "power-system",
+      "measurement": "load_percent"
+    },
+    {
+      "nodeId": "power-2019.batt_capacity",
+      "place": "power-system",
+      "measurement": "batt_capacity"
+    },
+    {
+      "nodeId": "power-2019.batt_volt",
+      "place": "power-system",
+      "measurement": "batt_volt"
+    },
+    {
+      "nodeId": "power-2019.batt_charge_amps",
+      "place": "power-system",
+      "measurement": "batt_charge_amps"
+    },
+    {
+      "nodeId": "power-2019.batt_discharge_amps",
+      "place": "power-system",
+      "measurement": "batt_discharge_amps"
+    },
+    {
+      "nodeId": "power-2019.pv_volts",
+      "place": "power-system",
+      "measurement": "pv_volts"
+    },
+    {
+      "nodeId": "power-2019.pv_amps",
+      "place": "power-system",
+      "measurement": "pv_amps"
+    },
+    {
+      "nodeId": "power-2019.temp",
+      "place": "power-system",
+      "measurement": "temp"
+    }
+  ],
+  "overview": [
+    "batt_capacity",
+    "ac_watt",
+    "pv_amps"
+  ],
+  "events": [
+    {
+      "id": "battery-low",
+      "name": "Lowest battery level",
+      "nodeId": "power-2019.batt_capacity",
+      "time": 1552451104921
+    },
+    {
+      "id": "load-peak",
+      "name": "Highest load",
+      "nodeId": "power-2019.ac_watt",
+      "time": 1552388260040
+    }
+  ]
+}

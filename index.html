@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>D-MARS: one habitat, two control rooms</title>
+    <meta
+      name="description"
+      content="Real telemetry from a simulated Mars mission, seen live in the habitat and ten minutes later on Earth."
+    />
+    <link rel="icon" href="openmct/favicons/favicon-32x32.png" />
+    <link rel="stylesheet" href="/src/console.css" />
+  </head>
+  <body>
+    <header>
+      <div class="title">
+        <h1>One habitat, two control rooms</h1>
+        <p id="description"></p>
+      </div>
+      <div class="controls">
+        <label
+          >Mission
+          <select id="mission"></select
+        ></label>
+        <button id="play" type="button">Pause</button>
+        <label>
+          Speed
+          <select id="speed">
+            <option value="1">1x</option>
+            <option value="60">60x</option>
+            <option value="300">300x</option>
+            <option value="1800">1800x</option>
+          </select>
+        </label>
+        <label
+          >Jump to
+          <select id="event"></select
+        ></label>
+        <button id="jump" type="button">Go</button>
+        <time id="now"></time>
+      </div>
+      <input id="timeline" type="range" aria-label="Mission time" step="60000" />
+    </header>
+    <main>
+      <section id="habitat">
+        <h2>Habitat (Mars) <span>live</span></h2>
+        <p class="status" aria-live="polite"></p>
+        <iframe title="Habitat control room"></iframe>
+      </section>
+      <section id="earth">
+        <h2>Mission Support (Earth) <span id="delay"></span></h2>
+        <p class="status" aria-live="polite"></p>
+        <iframe title="Mission Support control room"></iframe>
+      </section>
+    </main>
+    <script type="module" src="/src/console.ts"></script>
+  </body>
+</html>

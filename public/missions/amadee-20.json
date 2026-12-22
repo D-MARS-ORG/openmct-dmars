@@ -1,0 +1,263 @@
+{
+  "id": "amadee-20",
+  "name": "AMADEE-20",
+  "description": "Air sensors in the D-MARS habitat, October to November 2021.",
+  "recording": "data/amadee-20.json",
+  "sampleIntervalSeconds": 600,
+  "earthDelaySeconds": 600,
+  "places": [
+    {
+      "id": "habitat-1",
+      "name": "Habitat 1"
+    },
+    {
+      "id": "habitat-2",
+      "name": "Habitat 2"
+    },
+    {
+      "id": "airlock",
+      "name": "Airlock"
+    },
+    {
+      "id": "outside",
+      "name": "Outside"
+    }
+  ],
+  "measurements": [
+    {
+      "id": "temperature",
+      "name": "Temperature",
+      "unit": "°C",
+      "decimals": 1
+    },
+    {
+      "id": "humidity",
+      "name": "Humidity",
+      "unit": "%",
+      "decimals": 1
+    },
+    {
+      "id": "pressure",
+      "name": "Pressure",
+      "unit": "hPa",
+      "decimals": 1
+    },
+    {
+      "id": "altitude",
+      "name": "Altitude (from pressure)",
+      "unit": "m",
+      "decimals": 1
+    },
+    {
+      "id": "eco2",
+      "name": "eCO2",
+      "unit": "ppm",
+      "decimals": 0
+    },
+    {
+      "id": "tvoc",
+      "name": "TVOC",
+      "unit": "ppb",
+      "decimals": 0
+    },
+    {
+      "id": "h2-raw",
+      "name": "H2 (raw signal)",
+      "unit": "raw signal",
+      "decimals": 0
+    },
+    {
+      "id": "ethanol-raw",
+      "name": "Ethanol (raw signal)",
+      "unit": "raw signal",
+      "decimals": 0
+    }
+  ],
+  "sensors": [
+    {
+      "nodeId": "ff4b8240-80d7-47cd-9ede-6d56752c88db",
+      "place": "habitat-1",
+      "measurement": "temperature"
+    },
+    {
+      "nodeId": "8837e6c0-1fd6-4e6e-a3cd-da69367135a7",
+      "place": "habitat-1",
+      "measurement": "humidity"
+    },
+    {
+      "nodeId": "4c884c66-7e37-4140-b872-b0e4722ddde1",
+      "place": "habitat-1",
+      "measurement": "pressure"
+    },
+    {
+      "nodeId": "cd6b89ea-51f2-4911-8aad-bb6a339fb594",
+      "place": "habitat-1",
+      "measurement": "altitude"
+    },
+    {
+      "nodeId": "ad702d2d-a134-407b-9cf7-270151ee177e",
+      "place": "habitat-1",
+      "measurement": "eco2"
+    },
+    {
+      "nodeId": "97bf84a8-4810-47cf-930d-f49ca733d2c1",
+      "place": "habitat-1",
+      "measurement": "tvoc"
+    },
+    {
+      "nodeId": "7fe15b40-7e4c-4382-8b92-ce2f019d5d31",
+      "place": "habitat-1",
+      "measurement": "h2-raw"
+    },
+    {
+      "nodeId": "2b01ca31-35fa-479f-a61c-ff47f6f7af5d",
+      "place": "habitat-1",
+      "measurement": "ethanol-raw"
+    },
+    {
+      "nodeId": "af281f1c-c732-4443-9a67-ccf4ff9f7f68",
+      "place": "habitat-2",
+      "measurement": "temperature"
+    },
+    {
+      "nodeId": "48b738c0-009a-405a-afe9-98b5c28b4079",
+      "place": "habitat-2",
+      "measurement": "humidity"
+    },
+    {
+      "nodeId": "3a1a0d78-56a3-4a14-a6a6-582f66276501",
+      "place": "habitat-2",
+      "measurement": "pressure"
+    },
+    {
+      "nodeId": "8637c07a-f715-40e6-8164-60daf3d65735",
+      "place": "habitat-2",
+      "measurement": "altitude"
+    },
+    {
+      "nodeId": "fabde604-6e05-46d0-a0ce-fbe16a65d395",
+      "place": "habitat-2",
+      "measurement": "eco2"
+    },
+    {
+      "nodeId": "4dd6d76f-896b-4ae7-8d82-b61a26762d9c",
+      "place": "habitat-2",
+      "measurement": "tvoc"
+    },
+    {
+      "nodeId": "5d9bfdce-1830-400b-87b7-a51b7f73a825",
+      "place": "habitat-2",
+      "measurement": "h2-raw"
+    },
+    {
+      "nodeId": "b0f5f14a-c826-4715-a773-242310b5d8bb",
+      "place": "habitat-2",
+      "measurement": "ethanol-raw"
+    },
+    {
+      "nodeId": "0104fbed-e735-4a81-b694-7065807af3ed",
+      "place": "airlock",
+      "measurement": "temperature"
+    },
+    {
+      "nodeId": "01acf1e5-8f53-47a7-838e-2679ca663526",
+      "place": "airlock",
+      "measurement": "humidity"
+    },
+    {
+      "nodeId": "90995cdf-b738-4878-813c-98da5f15e959",
+      "place": "airlock",
+      "measurement": "pressure"
+    },
+    {
+      "nodeId": "e1bd197d-a72a-446c-bcfd-a1d3981b93ea",
+      "place": "airlock",
+      "measurement": "altitude"
+    },
+    {
+      "nodeId": "60730cd9-f2a0-4d88-9b38-28e2292df132",
+      "place": "airlock",
+      "measurement": "eco2"
+    },
+    {
+      "nodeId": "3a350525-2500-453f-b23d-e5b02ff19b38",
+      "place": "airlock",
+      "measurement": "tvoc"
+    },
+    {
+      "nodeId": "a9abcfef-427c-4a6e-895b-adbc8398cbe7",
+      "place": "airlock",
+      "measurement": "h2-raw"
+    },
+    {
+      "nodeId": "227e6b22-b859-420f-b47b-9e88e69541aa",
+      "place": "airlock",
+      "measurement": "ethanol-raw"
+    },
+    {
+      "nodeId": "d83b1285-b2c3-4e90-bc0f-52cae41e781e",
+      "place": "outside",
+      "measurement": "temperature"
+    },
+    {
+      "nodeId": "b0052e24-8bb8-4d42-a732-d19c4f642a7c",
+      "place": "outside",
+      "measurement": "humidity"
+    },
+    {
+      "nodeId": "81561394-a6f5-47b6-aabd-434861837fd7",
+      "place": "outside",
+      "measurement": "pressure"
+    },
+    {
+      "nodeId": "1416a19d-ff5f-4e89-9ef8-a43977c6f210",
+      "place": "outside",
+      "measurement": "altitude"
+    },
+    {
+      "nodeId": "21f24631-adef-487e-837a-fcd03606bb82",
+      "place": "outside",
+      "measurement": "eco2"
+    },
+    {
+      "nodeId": "3fa885bc-f90a-41f6-99af-984aa2ec6cc0",
+      "place": "outside",
+      "measurement": "tvoc"
+    },
+    {
+      "nodeId": "3138798d-8317-48cb-8d01-1c934d3aaf2f",
+      "place": "outside",
+      "measurement": "h2-raw"
+    },
+    {
+      "nodeId": "a08f1a42-0120-4d84-a747-2bc86a8c7b48",
+      "place": "outside",
+      "measurement": "ethanol-raw"
+    }
+  ],
+  "overview": [
+    "temperature",
+    "humidity",
+    "eco2"
+  ],
+  "events": [
+    {
+      "id": "eco2-peak",
+      "name": "Highest eCO2 reading, Habitat 1",
+      "nodeId": "ad702d2d-a134-407b-9cf7-270151ee177e",
+      "time": 1634482365014
+    },
+    {
+      "id": "cold-morning",
+      "name": "Lowest temperature, Habitat 2",
+      "nodeId": "af281f1c-c732-4443-9a67-ccf4ff9f7f68",
+      "time": 1635711574901
+    },
+    {
+      "id": "airlock-heat",
+      "name": "Highest temperature, Airlock",
+      "nodeId": "0104fbed-e735-4a81-b694-7065807af3ed",
+      "time": 1635409518770
+    }
+  ]
+}

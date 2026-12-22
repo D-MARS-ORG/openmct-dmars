@@ -1,0 +1,118 @@
+:root {
+  color-scheme: dark;
+  --mars: #e0784a;
+  --earth: #5aa9e6;
+  font:
+    15px/1.4 system-ui,
+    sans-serif;
+  background: #14161a;
+  color: #e8e8e8;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  padding: 0.75rem 1rem 0.5rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem 1.5rem;
+  align-items: center;
+}
+h1 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+.title p {
+  margin: 0;
+  color: #aab;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+button,
+select {
+  font: inherit;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  border: 1px solid #555;
+  background: #262a31;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+#play {
+  min-width: 4.5rem;
+}
+#now {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+#timeline {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+main {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  padding: 0 0.5rem 0.5rem;
+}
+section {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-top: 4px solid var(--room);
+  background: #1c1f25;
+}
+#habitat {
+  --room: var(--mars);
+}
+#earth {
+  --room: var(--earth);
+}
+h2 {
+  font-size: 1.05rem;
+  margin: 0.5rem 0.75rem 0;
+}
+h2 span {
+  color: var(--room);
+  font-weight: 400;
+}
+.status {
+  margin: 0 0.75rem 0.5rem;
+  color: #aab;
+  font-variant-numeric: tabular-nums;
+}
+.status[data-seen='true'] {
+  color: var(--room);
+}
+iframe {
+  flex: 1;
+  border: 0;
+  background: #222;
+}
+@media (max-width: 900px) {
+  body {
+    height: auto;
+  }
+  header,
+  main {
+    grid-template-columns: 1fr;
+  }
+  iframe {
+    flex: none;
+    height: 70vh;
+  }
+}
