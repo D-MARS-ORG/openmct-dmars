@@ -68,9 +68,17 @@ In this browser-only demo the delay is for show, because the whole recording is 
 | `npm run lint`                      | Checks code style; `npm run format` fixes formatting |
 | `npm run build`                     | Builds the static site into `dist/`                  |
 
+| Folder    | Contents                                                           |
+| --------- | ------------------------------------------------------------------ |
+| `src/`    | The two pages and their code                                       |
+| `public/` | Recordings and habitat files, served as they are                   |
+| `tests/`  | `unit/` for the logic, `e2e/` for the built demo in a browser      |
+| `tools/`  | Converters for the original recordings, and the Open MCT copy step |
+| `docs/`   | Data notes, hosting and images                                     |
+
 Every pull request runs all of these. Dependabot proposes updates once a month, grouped.
 
-**To add a mission**, write a converter like those in `tools/`, add a habitat file, and list the mission in `src/console.ts` and `tests/missions.test.ts`.
+**To add a mission**, write a converter like those in `tools/`, add a habitat file, and list the mission in `src/console.ts` and `tests/unit/missions.test.ts`.
 
 ## Roadmap
 

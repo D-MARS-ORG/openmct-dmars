@@ -1,10 +1,10 @@
 import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
-import type { Mission } from '../src/core/mission';
-import { buildObjects } from '../src/openmct/objects';
+import type { Mission } from '../../src/core/mission';
+import { buildObjects } from '../../src/openmct/objects';
 
 const mission = JSON.parse(
-  readFileSync(new URL('../public/missions/amadee-20.json', import.meta.url), 'utf8')
+  readFileSync(new URL('../../public/missions/amadee-20.json', import.meta.url), 'utf8')
 ) as Mission;
 const objects = buildObjects(mission, 'earth');
 

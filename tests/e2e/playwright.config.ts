@@ -3,11 +3,14 @@ import { defineConfig } from '@playwright/test';
 const port = 4173;
 
 export default defineConfig({
-  testDir: 'e2e',
+  testDir: '.',
+  outputDir: '../../test-results',
   fullyParallel: true,
   timeout: 60_000,
   retries: process.env.CI ? 1 : 0,
-  reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
+  reporter: process.env.CI
+    ? [['list'], ['html', { open: 'never', outputFolder: '../../playwright-report' }]]
+    : 'list',
   use: {
     baseURL: `http://localhost:${port}`,
     viewport: { width: 1600, height: 950 },

@@ -10,16 +10,21 @@
     "node": ">=24.14.1"
   },
   "scripts": {
-    "assets": "node scripts/copy-openmct.mjs",
+    "assets": "node tools/copy-openmct.mjs",
     "predev": "npm run assets",
     "dev": "vite",
     "prebuild": "npm run assets",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "test:e2e": "playwright test",
-    "lint": "eslint . && prettier --check .",
-    "format": "prettier --write ."
+    "test:e2e": "playwright test --config tests/e2e/playwright.config.ts",
+    "lint": "eslint . && prettier --check . \"!public/**\"",
+    "format": "prettier --write . \"!public/**\""
+  },
+  "prettier": {
+    "singleQuote": true,
+    "trailingComma": "none",
+    "printWidth": 100
   },
   "dependencies": {
     "openmct": "^4.3.1"

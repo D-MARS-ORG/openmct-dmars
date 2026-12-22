@@ -1,17 +1,17 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import type { Mission } from '../src/core/mission';
-import type { RecordingFile } from '../src/core/source';
+import type { Mission } from '../../src/core/mission';
+import type { RecordingFile } from '../../src/core/source';
 
 const read = <T>(path: string) =>
-  JSON.parse(readFileSync(new URL(`../public/${path}`, import.meta.url), 'utf8')) as T;
+  JSON.parse(readFileSync(new URL(`../../public/${path}`, import.meta.url), 'utf8')) as T;
 const EXPECTED: Record<string, { sensors: number; samples: number }> = {
   'amadee-20': { sensors: 32, samples: 67_738 },
   'power-2019': { sensors: 9, samples: 27_027 }
 };
 
 it('covers every mission file', () => {
-  const files = readdirSync(new URL('../public/missions', import.meta.url));
+  const files = readdirSync(new URL('../../public/missions', import.meta.url));
   expect(files.map((f) => f.replace('.json', '')).sort()).toEqual(Object.keys(EXPECTED));
 });
 
