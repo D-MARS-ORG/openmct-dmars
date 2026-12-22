@@ -1,52 +1,39 @@
 {
   "name": "openmct-dmars",
-  "version": "0.0.1",
-  "description": "Open MCT for D-MARS",
-  "main": "dist/app.js",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Habitat telemetry seen from Mars and from Earth, built on NASA's Open MCT",
+  "license": "Apache-2.0",
+  "repository": "github:D-MARS-ORG/openmct-dmars",
+  "type": "module",
+  "engines": {
+    "node": ">=24.14.1"
+  },
   "scripts": {
-    "prebuild": "tslint -c tslint.json -p tsconfig.json --fix",
-    "build": "tsc",
-    "prestart": "npm run build",
-    "start": "nodemon",
-    "debug": "node --nolazy --inspect-brk=9229 server/app.js",
-    "prod": "npm run build && copyfiles .env package.json 'client/**' ./dist"
+    "assets": "node scripts/copy-openmct.mjs",
+    "predev": "npm run assets",
+    "dev": "vite",
+    "prebuild": "npm run assets",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write ."
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/D-MARS-ORG/openmct-dmars.git"
-  },
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/D-MARS-ORG/openmct-dmars/issues"
-  },
-  "homepage": "https://github.com/D-MARS-ORG/openmct-dmars#readme",
   "dependencies": {
-    "@babel/core": "^7.7.7",
-    "@babel/node": "^7.7.7",
-    "@babel/preset-env": "^7.7.7",
-    "@types/cors": "^2.8.8",
-    "@types/debounce-promise": "^3.1.1",
-    "@types/dotenv": "^8.2.0",
-    "@types/express": "^4.17.2",
-    "@types/node": "^22.20.8",
-    "axios": "^0.34.0",
-    "babel-loader": "^8.0.6",
-    "cors": "^2.8.5",
-    "debounce-promise": "^3.1.2",
-    "dotenv": "^8.2.0",
-    "express": "^4.18.2",
-    "nodemon": "^3.1.14",
-    "openmct": "1.6.2",
-    "querystring": "^0.2.0",
-    "socket.io": "^4.8.4",
-    "timed-cache": "^1.1.5",
-    "typescript": "^5.9.3",
-    "ws": "^6.2.7"
+    "openmct": "^4.3.1"
   },
   "devDependencies": {
-    "copyfiles": "^2.4.0",
-    "ts-node": "^10.9.2",
-    "tslint": "^6.1.0"
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
   }
 }

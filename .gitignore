@@ -1,8 +1,9 @@
-openmct
-node_modules
-npm-debug.log
-.idea
-/.vscode/
-/dist/
-/docs/
-package-lock.json
+node_modules/
+dist/
+public/openmct/
+playwright-report/
+test-results/
+.env
+.DS_Store
+.idea/
+.vscode/
