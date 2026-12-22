@@ -2,6 +2,8 @@
 
 Telemetry from a simulated Mars mission, seen from two control rooms: the **habitat on Mars**, live, and **Mission Support on Earth**, ten minutes later. Built on [Open MCT](https://github.com/nasa/openmct), NASA's mission control framework.
 
+**[Open the live demo](https://d-mars-org.github.io/openmct-dmars/)**. It runs in your browser, with nothing to install.
+
 ![The habitat sees an eCO2 peak; ten minutes later it reaches Earth](docs/images/delay.gif)
 
 The habitat sees the highest eCO2 reading of the mission as it happens. Earth sees it ten minutes later. The recording above plays at 60x speed.
