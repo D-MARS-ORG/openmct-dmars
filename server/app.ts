@@ -1,6 +1,6 @@
 import 'dotenv/config';
 import express from 'express';
-import socketIO from 'socket.io';
+import { Server } from 'socket.io';
 import http from 'http';
 import cors from 'cors';
 
@@ -12,7 +12,7 @@ const habitat = new Habitat();
 const app = express();
 
 const server = http.createServer(app);
-const io = socketIO().listen(server);
+const io = new Server(server, { cors: { origin: '*' } });
 const port = process.env.PORT || 80;
 const url = `localhost:${port}`;
 

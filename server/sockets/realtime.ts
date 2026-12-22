@@ -1,9 +1,9 @@
-import socketIO from 'socket.io';
+import { Namespace } from 'socket.io';
 
 import Habitat from './../habitat';
 import StateItemInfo from '../models/StateItemInfo';
 
-export default (io: socketIO.Namespace, habitat: Habitat) => {
+export default (io: Namespace, habitat: Habitat) => {
     io.on('connection', socket => {
         const notifySubscribers = (stateItemInfo: StateItemInfo) => {
             if (subscribed[stateItemInfo.Name]) {
