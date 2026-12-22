@@ -1,8 +1,8 @@
-import socketIO from 'socket.io';
+import { Server } from 'socket.io';
 
 import Realtime from './realtime';
 import Habitat from './../habitat';
 
-export default (io: socketIO.Server, habitat: Habitat) => {
+export default (io: Server, habitat: Habitat) => {
     Realtime(io.of('/realtime'), habitat);
 };
