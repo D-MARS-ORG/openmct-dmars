@@ -2,9 +2,17 @@
 
 Telemetry from a simulated Mars mission, seen from two control rooms: the **habitat on Mars**, live, and **Mission Support on Earth**, ten minutes later. Built on [Open MCT](https://github.com/nasa/openmct), NASA's mission control framework.
 
-![The habitat sees an eCO2 peak while Earth, ten minutes behind, does not see it yet](docs/images/delay.png)
+![The habitat sees an eCO2 peak; ten minutes later it reaches Earth](docs/images/delay.gif)
 
-The picture shows both rooms at the same moment. The habitat already sees the highest eCO2 reading of the mission. On Earth it is still on its way.
+The habitat sees the highest eCO2 reading of the mission as it happens. Earth sees it ten minutes later. The recording above plays at 60x speed.
+
+**Both rooms at the same moment.** The habitat reads 37,430 ppm, while Earth still shows 1,983 ppm:
+
+![Both control rooms, with the eCO2 peak visible only in the habitat](docs/images/side-by-side.png)
+
+| Each room in the full Open MCT                                                    | A second mission: habitat power, 2019                                   |
+| --------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| ![Temperature, humidity and eCO2 in the full Open MCT](docs/images/full-view.png) | ![The battery level falling to its lowest point](docs/images/power.png) |
 
 ## What you are looking at
 
