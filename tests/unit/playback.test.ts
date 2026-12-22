@@ -1,5 +1,11 @@
 import { expect, it } from 'vitest';
-import { jumpTo, missionTimeAt, setPlaying, setSpeed, startPlayback } from '../src/core/playback';
+import {
+  jumpTo,
+  missionTimeAt,
+  setPlaying,
+  setSpeed,
+  startPlayback
+} from '../../src/core/playback';
 
 const range = { start: 1_000, end: 1_000_000 };
 

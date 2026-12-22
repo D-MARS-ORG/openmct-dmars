@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { Downlink } from '../src/core/downlink';
-import { Recording } from '../src/core/source';
+import { Downlink } from '../../src/core/downlink';
+import { Recording } from '../../src/core/source';
 
 const MIN = 60_000;
 const T0 = Date.UTC(2021, 9, 17, 12);

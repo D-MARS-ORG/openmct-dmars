@@ -6,5 +6,5 @@ export default tseslint.config(
   { ignores: ['dist', 'public', 'playwright-report', 'test-results'] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
-  { files: ['tools/**', 'scripts/**'], languageOptions: { globals: globals.node } }
+  { files: ['tools/**'], languageOptions: { globals: globals.node } }
 );
