@@ -58,6 +58,8 @@ flowchart LR
 - **Downlink** (`src/core/downlink.ts`): the only way a room reads telemetry. A sample is visible once it is old enough, and it keeps its original time.
 - **Rooms** (`src/room.ts`, `src/openmct/`): Open MCT with a clock that shows mission time.
 
+[The design notes](docs/design.md) explain each part and the reasons behind it.
+
 In this browser-only demo the delay is for show, because the whole recording is downloaded. In a real exercise a server must hold the data back. [Hosting](docs/hosting.md) describes how.
 
 ## Develop
@@ -76,7 +78,7 @@ In this browser-only demo the delay is for show, because the whole recording is 
 | `public/` | Recordings and habitat files, served as they are                   |
 | `tests/`  | `unit/` for the logic, `e2e/` for the built demo in a browser      |
 | `tools/`  | Converters for the original recordings, and the Open MCT copy step |
-| `docs/`   | Data notes, hosting and images                                     |
+| `docs/`   | Design, data notes, hosting and images                             |
 
 Every pull request runs all of these. Dependabot proposes updates once a month, grouped.
 
@@ -94,7 +96,7 @@ The first version of this dashboard ran during AMADEE-20 in 2021, with live data
 
 What this version does differently:
 
-- **Cost.** The first server read a sensor's full history from a pay-per-read cloud database on every update, so the cost grew with time. This version has no such database.
+- **Cost.** At first, the server downloaded a sensor's full history from a cloud database at every update, so the cost grew with time. The team limited this in autumn 2021. This version has no database at all.
 - **Configuration.** Each control room had its own copy of the sensor list. Now there is one habitat file.
 - **Deployment.** Releases were copied to one server by hand. Now they are built and tested automatically.
 
