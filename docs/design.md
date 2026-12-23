@@ -87,15 +87,15 @@ That is fine for a demo. In a real exercise, the people on Earth must not be abl
 
 The rule stays the same and moves to the server. [Hosting](hosting.md#mission-two-sites) describes that setup.
 
-## Why did the database cost of the 2021 version keep growing?
+## Why did the database cost grow in 2021, and how was it fixed?
 
-The first version kept its data in Firebase, a cloud database that charges for the amount of data downloaded. To get one new value, the server downloaded **everything** that sensor had ever recorded, and it did so again at each update.
+The dashboard read its data from Firebase, a cloud database that charges for the amount of data downloaded. At first, to get one new value, the server downloaded **everything** that sensor had ever recorded, and it did so again at each update.
 
 Take a sensor that reports every ten minutes, read at the same pace. After 30 days it has 4,320 samples. Reading them all 144 times a day downloads about 622,000 samples, to learn 144 new ones. The next day it is more. And that is one sensor of more than 30.
 
-In September and October 2021 the team limited each read to the newest 50 records, which stopped the growth.
+**The fix:** in September and October 2021 we changed the server to read only the newest 50 records, and to update less often. The size of a read no longer depended on how much history there was, so the cost stopped growing.
 
-This version avoids the problem: it has no database, and each visitor downloads one file of fixed size. For a future live version, the lesson is to ask only for what is new.
+This version has no database, and each visitor downloads one file of fixed size. For a future live version, the lesson is to ask only for what is new.
 
 ### What else changed since 2021
 

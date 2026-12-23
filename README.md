@@ -96,7 +96,7 @@ The first version of this dashboard ran during AMADEE-20 in 2021, with live data
 
 What this version does differently:
 
-- **Cost.** At first, the server downloaded a sensor's full history from a cloud database at every update, so the cost grew with time. The team limited this in autumn 2021. This version has no database at all.
+- **Cost.** At first, the server downloaded a sensor's full history from a cloud database at every update, so the cost grew with time. We found the cause and fixed it in autumn 2021 by reading only the newest records. This version needs no database at all.
 - **Configuration.** Each control room had its own copy of the sensor list. Now there is one habitat file.
 - **Deployment.** Releases were copied to one server by hand. Now they are built and tested automatically.
 
